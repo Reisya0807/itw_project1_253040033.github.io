@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="css/output.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Share+Tech&display=swap" rel="stylesheet">
+
+  <style>
+    html {
+  scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .font-brand {
+      font-family: 'Share Tech', sans-serif;
+    }
+  </style>
+</head>
+<body class="scroll-smooth">
+  <nav class="fixed top-0 w-full bg-white z-50 shadow-md">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#home" class="font-brand text-xl tracking-wide">
+        - Reisya Prasetya Gandhi -
+      </a>
+      <ul class="hidden lg:flex gap-6 font-medium">
+        <li>
+          <a href="#home" class="inline-block transition hover:-translate-y-1 text-gray-700 hover:text-[#5A7863]">
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="#about" class="inline-block transition hover:-translate-y-1 text-gray-700 hover:text-[#5A7863]">
+            About
+          </a>
+        </li>
+        <li>
+          <a href="#skills" class="inline-block transition hover:-translate-y-1 text-gray-700 hover:text-[#5A7863]">
+            Skills
+          </a>
+        </li>
+        <li>
+          <a href="#projects" class="inline-block transition hover:-translate-y-1 text-gray-700 hover:text-[#5A7863]">
+            Projects
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="inline-block transition hover:-translate-y-1 text-gray-700 hover:text-[#5A7863]">
+            Contact
+          </a>
+        </li>
+      </ul>
+
+      <button id="menu-btn"
+        class="lg:hidden text-2xl text-gray-700 focus:outline-none">
+        =
+      </button>
+    </div>
+
+    <div id="mobile-menu"
+      class="lg:hidden hidden bg-white shadow-md">
+      <ul class="flex flex-col gap-4 px-6 py-4 font-medium">
+        <li><a href="#home" class="text-gray-700 hover:text-[#5A7863]">Home</a></li>
+        <li><a href="#about" class="text-gray-700 hover:text-[#5A7863]">About</a></li>
+        <li><a href="#skills" class="text-gray-700 hover:text-[#5A7863]">Skills</a></li>
+        <li><a href="#projects" class="text-gray-700 hover:text-[#5A7863]">Projects</a></li>
+        <li><a href="#contact" class="text-gray-700 hover:text-[#5A7863]">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="home" class="min-h-screen flex items-center px-6 lg:px-20 pt-24">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 items-center gap-10">
+      <div class="order-1 lg:order-2 flex justify-center relative">
+        <div class="relative">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="absolute w-[420px] h-[420px] -top-40 -left-24 -rotate-6 z-0">
+            <path fill="#5A7863"d="M33.9,-58.3C45.5,-52,57.6,-46.1,68.5,-36.5C79.4,-26.8,89,-13.4,82.4,-3.8C75.8,5.8,53,11.6,41.8,20.8C30.7,30,31.3,42.6,26.3,53.9C21.3,65.2,10.6,75.2,-0.2,75.6C-11.1,76,-22.3,66.9,-26.1,54.9C-29.8,42.9,-26.3,28,-36.8,18.4C-47.2,8.8,-71.7,4.4,-78.8,-4.1C-85.9,-12.6,-75.7,-25.2,-63.5,-31.9C-51.4,-38.6,-37.3,-39.4,-26.4,-46.1C-15.5,-52.9,-7.7,-65.6,1.7,-68.5C11.1,-71.4,22.3,-64.6,33.9,-58.3Z" transform="translate(100 100)"/>
+          </svg>
+          <img src="img/25120300100 - pasfotobr.jpeg" alt="Reisya" class="w-[200px] rounded-[100%] relative z-10 -translate-y-14">
+        </div>
+      </div>
+      <div class="order-2 lg:order-1">
+        <h1 class="text-3xl lg:text-5xl font-semibold uppercase leading-tight">
+          Hi, I'm <br>
+          <span class="text-[#5A7863]">Reisya Prasetya Gandhi</span>
+        </h1>
+        <p class="mt-4 uppercase tracking-wide text-[#90AB8B]">
+         College Student | Informatics Engineer
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-center text-3xl font-semibold mb-12 text-[#90AB8B]">
+        About Me
+      </h2>
+      <div class="grid md:grid-cols-2 gap-10 text-lg leading-relaxed text-justify">
+        <p>
+          I am an Informatics student with a strong interest in web development
+          and user interface design. I enjoy creating clean, responsive,
+          and user-friendly websites by combining both functionality and visual design.
+          I have experience working with HTML, CSS, JavaScript, and Bootstrap
+          to build structured and modern web layouts.
+        </p>
+
+        <p>
+          Through personal projects and continuous practice, I am steadily improving
+          my technical skills and problem-solving abilities. I believe that learning
+          by doing is the most effective way to grow, especially in the fast-evolving
+          world of technology. I am motivated to keep exploring new tools and frameworks
+          that can help me become a better developer.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-center text-3xl font-semibold mb-14 text-[#90AB8B]">
+        My Skill
+      </h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-gray-100 rounded-xl p-6 text-center shadow hover:-translate-y-2 transition">
+          <img src="img/html.png" class="w-16 h-16 mx-auto mb-4" alt="HTML">
+          <p class="text-sm font-extrabold text-[#5A7863]">HTML</p>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl p-6 text-center shadow hover:-translate-y-2 transition">
+          <img src="img/css.png" class="w-16 h-16 mx-auto mb-4" alt="CSS">
+          <p class="text-sm font-extrabold text-[#5A7863]">CSS</p>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl p-6 text-center shadow hover:-translate-y-2 transition">
+          <img src="img/js.png" class="w-16 h-16 mx-auto mb-4" alt="JavaScript">
+          <p class="text-sm font-extrabold text-[#5A7863]">Javascript</p>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl p-6 text-center shadow hover:-translate-y-2 transition">
+          <img src="img/php.png" class="w-16 h-16 mx-auto mb-4" alt="Tailwind">
+          <p class="text-sm font-extrabold text-[#5A7863]">PHP</p>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl p-6 text-center shadow hover:-translate-y-2 transition">
+          <img src="img/bootstrap.png" class="w-auto h-16 mx-auto mb-4" alt="Bootstrap">
+          <p class="text-sm font-extrabold text-[#5A7863]">Bootstrap</p>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl p-6 text-center shadow hover:-translate-y-2 transition">
+          <img src="img/xampp.png" class="w-16 h-16 mx-auto mb-4" alt="Git">
+          <p class="text-sm font-extrabold text-[#5A7863]">XAMPP</p>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl p-6 text-center shadow hover:-translate-y-2 transition">
+          <img src="img/react.png" class="w-16 h-16 mx-auto mb-4" alt="UI Design">
+          <p class="text-sm font-extrabold text-[#5A7863]">React</p>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl p-6 text-center shadow hover:-translate-y-2 transition">
+          <img src="img/Postgresql.png" class="w-16 h-16 mx-auto mb-4" alt="Problem Solving">
+          <p class="text-sm font-extrabold text-[#5A7863]">PostgreSQL</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="py-24 px-6 ">
+    <div class="max-w-7xl mx-auto">
+      
+      <h2 class="text-center text-3xl font-semibold mb-14 text-[#90AB8B]">
+        My Projects
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+        <div class="bg-gray-100 rounded-xl shadow overflow-hidden hover:-translate-y-2 transition">
+          <div class="h-56 overflow-hidden">
+            <img src="img/Screenshot 2025-05-18 180057.png" alt="Project 1" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6 text-center">
+            <h3 class="text-lg font-bold text-[#5A7863] mb-2">
+              Website-Based Recruitment Application
+            </h3>
+            <p class="text-sm text-gray-600">
+              This is a website-based recruitment application designed to assist companies in managing job vacancies and applicant data.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl shadow overflow-hidden hover:-translate-y-2 transition">
+          <div class="h-56 overflow-hidden">
+            <img src="img/Screenshot 2026-01-05 220416.png" alt="Project 2" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6 text-center">
+            <h3 class="text-lg font-bold text-[#5A7863] mb-2">
+              Website-Based Photo Gallery Application
+            </h3>
+            <p class="text-sm text-gray-600">
+            This is a website-based photo gallery application that allows users to display, organize, and manage photo collections.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl shadow overflow-hidden hover:-translate-y-2 transition">
+          
+          <div class="h-56 overflow-hidden">
+            <img src="img/Screenshot 2026-01-05 221504.png" alt="Project 3" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6 text-center">
+            <h3 class="text-lg font-bold text-[#5A7863] mb-2">
+              Simple Website-Based Try-Out Application
+            </h3>
+            <p class="text-sm text-gray-600">
+            This is a website-based simple try-out application developed to support practice tests and self-evaluation.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-24 px-6">
+    <div class="max-w-2xl mx-auto text-center">
+      <h2 class="text-3xl font-semibold mb-12 text-[#90AB8B]">
+        Contact Me
+      </h2>
+      <form name="reisya-contact-form" class="flex flex-col gap-6">
+        <div class="flex flex-col text-left">
+          <label for="name" class="mb-1 font-medium text-[#5A7863]">
+            Name
+          </label>
+          <input type="text" id="name" name="nama" placeholder="Your Name" class="px-4 py-3 border border-[#5A7863] rounded-md focus:outline-none focus:ring-2 focus:ring-[#5A7863]">
+        </div>
+
+        <div class="flex flex-col text-left">
+          <label for="email" class="mb-1 font-medium text-[#5A7863]">
+            Email
+          </label>
+          <input type="email" id="email" name="email" placeholder="Your Email" class="px-4 py-3 border border-[#5A7863] rounded-md focus:outline-none focus:ring-2 focus:ring-[#5A7863]" >
+        </div>
+
+        <div class="flex flex-col text-left">
+          <label for="message" class="mb-1 font-medium text-[#5A7863]">
+            Message
+          </label>
+          <textarea
+            id="message" name="pesan" placeholder="Your Message" rows="4" class="px-4 py-3 border border-[#5A7863] rounded-md resize-y focus:outline-none focus:ring-2 focus:ring-[#5A7863]">
+          </textarea>
+        </div>
+
+        <button type="submit" id="btnSubmit" class="w-full py-4 bg-[#5A7863] text-white text-lg rounded-md hover:bg-[#90AB8B] transition">
+          Send Message
+        </button>
+
+        <button type="button" id="btnLoading" disabled class="hidden w-full py-4 bg-[#90AB8B] text-white text-lg rounded-md flex items-center justify-center gap-3 cursor-not-allowed">
+          <span class="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
+          Loading
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="bg-black text-white text-center py-8">
+    <p class="text-base">
+      Created with <span class="text-red-500">❤</span> by
+      <a href="https://www.instagram.com/gndh_syaaa" target="_blank" class="font-semibold hover:text-pink-400 transition">
+        Reisya Prasetya Gandhi
+      </a>
+    </p>
+  </footer>
+  <script src="js/script.js"></script>    
+    <script>
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbxBPrNdVXrZC-WY6aphd94wW6LZZO8hj_Gzv1Jni_IZ5umRgbcbU8QhVMjeW7IPhH4k/exec'
+    const form = document.forms['reisya-contact-form']
+
+    form.addEventListener('submit', e => {
+        e.preventDefault()
+        fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+        .then(response => console.log('Success!', response))
+        .catch(error => console.error('Error!', error.message))
+    })
+    </script>
+    <script>
+  const btn = document.getElementById("menu-btn");
+  const menu = document.getElementById("mobile-menu");
+
+  btn.addEventListener("click", () => {
+    menu.classList.toggle("hidden");
+  });
+</script>
+
+
+
+</body>
+</html>
+
